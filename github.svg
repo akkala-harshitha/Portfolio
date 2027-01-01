@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" role="img" aria-label="Collaboration technology illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17212b"/><stop offset="1" stop-color="#0c1219"/></linearGradient><radialGradient id="glow"><stop stop-color="#b2a1df" stop-opacity=".22"/><stop offset="1" stop-color="#b2a1df" stop-opacity="0"/></radialGradient></defs>
+<rect width="270" height="270" fill="url(#bg)"/><circle cx="145" cy="128" r="118" fill="url(#glow)"/>
+<g stroke="#b2a1df" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="135" cy="136" rx="93" ry="39" transform="rotate(-28 135 136)"/><ellipse cx="135" cy="136" rx="93" ry="39" transform="rotate(48 135 136)"/><circle cx="135" cy="136" r="13" fill="#b2a1df"/><circle cx="211" cy="91" r="6" fill="#b2a1df"/><circle cx="68" cy="175" r="5" fill="#b2a1df"/></g>
+<path d="M20 231h230" stroke="#ffffff" stroke-opacity=".12"/><text x="22" y="251" fill="#a8b4bf" font-family="Arial,sans-serif" font-size="8" letter-spacing="2.1">COLLABORATION</text><text x="246" y="251" fill="#b2a1df" font-family="Arial,sans-serif" font-size="9" text-anchor="end">04</text>
+</svg>

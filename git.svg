@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" role="img" aria-label="Versioning technology illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17212b"/><stop offset="1" stop-color="#0c1219"/></linearGradient><radialGradient id="glow"><stop stop-color="#d78a65" stop-opacity=".22"/><stop offset="1" stop-color="#d78a65" stop-opacity="0"/></radialGradient></defs>
+<rect width="270" height="270" fill="url(#bg)"/><circle cx="145" cy="128" r="118" fill="url(#glow)"/>
+<g stroke="#d78a65" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M66 188V112q0-20 20-20h110M66 145h66q22 0 22-22V78M132 145h72"/><circle cx="66" cy="188" r="9"/><circle cx="196" cy="92" r="9"/><circle cx="158" cy="78" r="9"/><circle cx="204" cy="145" r="9"/></g>
+<path d="M20 231h230" stroke="#ffffff" stroke-opacity=".12"/><text x="22" y="251" fill="#a8b4bf" font-family="Arial,sans-serif" font-size="8" letter-spacing="2.1">VERSIONING</text><text x="246" y="251" fill="#d78a65" font-family="Arial,sans-serif" font-size="9" text-anchor="end">03</text>
+</svg>

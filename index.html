@@ -1,19 +1,134 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Akkala Harshitha — aspiring software developer portfolio.">
-<title>Akkala Harshitha | Portfolio</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d12">
+  <meta name="description" content="Portfolio of Akkala Harshitha, B.Tech CSE – AI & ML undergraduate interested in software engineering, Python, data structures, AI and DevOps.">
+  <title>Akkala Harshitha | Aspiring Software Engineer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
-<header class="nav"><div class="wrap navin"><a class="brand" href="#home">Akkala <span>Harshitha.</span></a><nav class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
-<main>
-<section class="wrap hero" id="home"><div><div class="eyebrow">Hello, welcome to my portfolio</div><h1>I'm <span class="gradient">Akkala<br>Harshitha</span></h1><h2 style="font-size:1.25rem;margin:0">Aspiring Software Developer · Tech Enthusiast</h2><p>I’m passionate about technology, building useful digital experiences, and continuously improving my problem-solving and development skills. Explore my skills and projects below.</p><div class="actions"><a class="btn primary" href="#projects">Explore Projects ↗</a><a class="btn" href="#contact">Get in Touch</a></div><div class="social" style="margin-top:25px"><a href="https://www.linkedin.com/in/akkala-harshitha-7177aa399" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/akkala-harshitha" target="_blank" rel="noopener">GitHub ↗</a></div></div><div class="photo-wrap"><img class="photo" src="assets/harshitha-profile.webp" alt="Akkala Harshitha"></div></section>
-<section class="section" id="about"><div class="wrap"><div class="eyebrow">A little about me</div><h2>About Me</h2><p class="about">I am Akkala Harshitha, an aspiring software developer with an interest in programming, web technologies, and creating practical solutions. I enjoy learning new tools, strengthening my technical foundation, and taking on challenges that help me grow. I’m looking forward to applying my knowledge, collaborating with others, and contributing to meaningful projects.</p></div></section>
-<section class="section" id="skills"><div class="wrap"><div class="eyebrow">What I work with</div><h2>Technical Skills</h2><p class="sub">A broad starter skills list — edit this section to keep only technologies and tools you have practised.</p><div class="grid"><article class="card skillgroup"><h3>Programming</h3><div class="taglist"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">C</span><span class="tag">JavaScript</span><span class="tag">Object-Oriented Programming</span><span class="tag">Data Structures</span><span class="tag">Problem Solving</span></div></article><article class="card skillgroup"><h3>Web Development</h3><div class="taglist"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive Design</span><span class="tag">DOM Basics</span><span class="tag">React (learning)</span></div></article><article class="card skillgroup"><h3>Database & Tools</h3><div class="taglist"><span class="tag">SQL</span><span class="tag">DBMS Fundamentals</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Debugging</span><span class="tag">MS Office</span></div></article></div></div></section>
-<section class="section" id="projects"><div class="wrap"><div class="eyebrow">Things I have built</div><h2>Featured Projects</h2><p class="sub">Replace these sample cards with your real projects, descriptions, and repository links.</p><div class="grid"><article class="card project"><h3>Project One — Add Your Project</h3><p>Write a short summary of the problem your project solves, what you built, and your contribution.</p><div class="tags">Add technologies used here</div><a href="https://github.com/akkala-harshitha" target="_blank" rel="noopener">Add project repository ↗</a></article><article class="card project"><h3>Project Two — Add Your Project</h3><p>Highlight an important feature, what you learned, or how the project works.</p><div class="tags">Add technologies used here</div><a href="https://github.com/akkala-harshitha" target="_blank" rel="noopener">Add project repository ↗</a></article><article class="card project"><h3>Project Three — Add Your Project</h3><p>Use this card for another academic, personal, or collaborative project.</p><div class="tags">Add technologies used here</div><a href="https://github.com/akkala-harshitha" target="_blank" rel="noopener">Add project repository ↗</a></article></div></div></section>
-<section class="section" id="education"><div class="wrap"><div class="eyebrow">Learning journey</div><h2>Education</h2><div class="card"><h3>Add your degree / course</h3><p>Add your college or institution, study period, and relevant coursework or achievements here.</p></div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="eyebrow">Let's connect</div><h2>Contact Me</h2><p class="sub">Have an opportunity or want to connect? Feel free to reach out.</p><div class="contactbox"><div><h3 style="margin:0 0 8px">Akkala Harshitha</h3><a href="mailto:akkalaharshitha8@gmail.com">akkalaharshitha8@gmail.com</a><div class="social" style="margin-top:14px"><a href="https://www.linkedin.com/in/akkala-harshitha-7177aa399" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/akkala-harshitha" target="_blank" rel="noopener">GitHub ↗</a></div></div><a class="btn primary" href="mailto:akkalaharshitha8@gmail.com">Email Me</a></div></div></section>
-</main><footer><div class="wrap">© <span id="year"></span> Akkala Harshitha. All rights reserved. <span class="small">Built with curiosity and continuous learning.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Akkala Harshitha home"><span class="brand-mark">AH</span><span>Akkala Harshitha<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certificates</a><a href="#development">Training</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-pulse"></span> B.Tech Undergraduate · 2028</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>Akkala<br><span>Harshitha.</span></h1>
+        <h2>Aspiring Software Engineer</h2>
+        <p class="hero-summary">Curious about technology, committed to learning, and building a strong foundation in software development and problem solving.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-quiet" href="#contact">Let's connect <span>↗</span></a></div>
+        <div class="hero-socials"><a href="https://github.com/akkalaharshitha" target="_blank" rel="noreferrer">GitHub ↗</a><span></span><a href="https://www.linkedin.com/in/akkala-harshitha-7177aa399" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="portrait-frame"><div class="portrait-glow"></div><img src="assets/profile-photo.png" alt="Portrait of Akkala Harshitha" class="profile-photo"><div class="portrait-outline"></div></div>
+        <div class="photo-caption"><span class="caption-line"></span><span>LEARNING · BUILDING · GROWING</span></div>
+        <div class="photo-details"><span>B.TECH CSE — AI &amp; ML</span><span>CGPA <strong>9.2 / 10</strong></span></div>
+        <div class="floating-note"><span class="note-icon">✳</span><span><strong>9.2 / 10</strong><small>Current CGPA</small></span></div>
+        <div class="hero-index">01 <i></i> PORTFOLIO</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 — 08</span></div>
+    </section>
+
+    <section class="section section-about" id="about">
+      <div class="section-shell about-grid">
+        <div class="section-heading reveal"><p class="section-label">01 / ABOUT</p><h2>Driven by curiosity.<br><em>Focused on growth.</em></h2></div>
+        <div class="about-content reveal"><p class="lead">I am a Computer Science and AI & ML undergraduate passionate about software engineering and emerging technologies.</p><p>I am continuously developing my programming skills in Python, strengthening my problem-solving abilities through Data Structures and Algorithms, and exploring DevOps and modern software development practices. I enjoy learning new technologies, taking on challenges, and building practical solutions. My goal is to become a skilled software engineer and contribute to innovative real-world projects.</p><div class="about-tags"><span>Problem solving</span><span>Continuous learning</span><span>Technology</span></div></div>
+      </div>
+    </section>
+
+    <section class="section section-education" id="education">
+      <div class="section-shell">
+        <div class="section-heading reveal"><p class="section-label">02 / EDUCATION</p><h2>Building my<br><em>foundation.</em></h2></div>
+        <article class="education-card reveal"><div class="education-symbol">ED<span>U.</span></div><div class="education-main"><p class="card-overline">BACHELOR'S DEGREE</p><h3>Bachelor of Technology</h3><p class="degree-name">Computer Science & Engineering — AI & ML</p><p class="college-name">Siddharth Institute of Engineering and Technology</p><div class="education-meta"><span>Expected Graduation · 2028</span><span>Undergraduate · 3rd Year</span></div></div><div class="cgpa-panel"><span>ACADEMIC PERFORMANCE</span><strong>9.2<small> / 10</small></strong><div class="cgpa-rule"><i></i></div><small>CGPA</small></div></article>
+      </div>
+    </section>
+
+    <section class="section section-skills" id="skills">
+      <div class="section-shell">
+        <div class="section-heading heading-row reveal"><div><p class="section-label">03 / TECHNICAL SKILLS</p><h2>Tools, concepts &<br><em>areas of exploration.</em></h2></div><p class="heading-aside">A growing toolkit shaped by coursework, self-learning and hands-on practice.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/python.svg" alt="Abstract Python programming visual"></div><div class="skill-body"><div class="skill-number">01</div><h3>Python Programming</h3><p>Programming fundamentals, control flow, functions, collections, modules and object-oriented programming.</p><div class="skill-foot">CORE PROGRAMMING</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/dsa.svg" alt="Abstract data structures and algorithms visual"></div><div class="skill-body"><div class="skill-number">02</div><h3>Data Structures & Algorithms</h3><p>Arrays, traversal, searching, two-pointer techniques, problem-solving patterns and algorithmic thinking.</p><div class="skill-foot">PROBLEM SOLVING</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/git.svg" alt="Abstract version control visual"></div><div class="skill-body"><div class="skill-number">03</div><h3>Git & Version Control</h3><p>Tracking code changes, commits, branches and maintaining an organised development workflow.</p><div class="skill-foot">DEVELOPMENT WORKFLOW</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/github.svg" alt="Abstract GitHub collaboration visual"></div><div class="skill-body"><div class="skill-number">04</div><h3>GitHub & Collaboration</h3><p>Repositories, project documentation, source-code sharing and publishing websites with GitHub Pages.</p><div class="skill-foot">COLLABORATION</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/devops.svg" alt="Abstract DevOps and cloud visual"></div><div class="skill-body"><div class="skill-number">05</div><h3>DevOps & Cloud Computing</h3><p>Exploring CI/CD, automation, containers and cloud infrastructure concepts for reliable software delivery.</p><div class="skill-foot">EXPLORING</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/ai.svg" alt="Abstract artificial intelligence visual"></div><div class="skill-body"><div class="skill-number">06</div><h3>AI & Machine Learning</h3><p>Learning the foundations of intelligent systems, machine learning concepts and practical AI applications.</p><div class="skill-foot">EMERGING TECHNOLOGY</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/database.svg" alt="Abstract database visual"></div><div class="skill-body"><div class="skill-number">07</div><h3>Database Management</h3><p>Understanding data organisation, relational database concepts, SQL fundamentals and querying.</p><div class="skill-foot">DATA FOUNDATIONS</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/analytics.svg" alt="Abstract data analytics visual"></div><div class="skill-body"><div class="skill-number">08</div><h3>Data Analytics</h3><p>Working with data, interpreting information and presenting insights through dashboard visualisation.</p><div class="skill-foot">INSIGHT & VISUALISATION</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/web.svg" alt="Abstract web development visual"></div><div class="skill-body"><div class="skill-number">09</div><h3>Web Development</h3><p>HTML foundations, page structure, responsive design concepts and the building blocks of websites.</p><div class="skill-foot">WEB FUNDAMENTALS</div></div></article>
+          <article class="skill-card reveal"><div class="skill-art"><img src="assets/skills/software.svg" alt="Abstract software engineering visual"></div><div class="skill-body"><div class="skill-number">10</div><h3>Software Engineering</h3><p>Exploring structured development, debugging, testing, software design and the development lifecycle.</p><div class="skill-foot">ENGINEERING PRACTICE</div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-projects" id="projects">
+      <div class="section-shell">
+        <div class="section-heading heading-row reveal"><div><p class="section-label">04 / SELECTED PROJECTS</p><h2>Ideas into<br><em>possibilities.</em></h2></div><p class="heading-aside">A mix of hands-on work, programme projects and concepts under development.</p></div>
+        <div class="project-list">
+          <article class="project-card reveal"><div class="project-count">01</div><div class="project-info"><div class="project-top"><span class="project-type">IDEATHON 2025 · CONCEPT</span><span class="project-status status-concept">Proposed concept</span></div><h3>Smart City: AI-Powered Urban Management System</h3><p>A proposed smart-city solution exploring how AI, data analytics and IoT could support traffic monitoring, waste management and environmental analysis.</p><div class="project-tags"><span>AI / ML</span><span>Data Analytics</span><span>IoT</span></div></div><div class="project-arrow">↗</div></article>
+          <article class="project-card reveal"><div class="project-count">02</div><div class="project-info"><div class="project-top"><span class="project-type">HACKATHON 2026 · TEAM PROTOTYPE</span><span class="project-status status-prototype">Prototype</span></div><h3>Triple S — Smart Safety Solution</h3><p>A team prototype exploring computer-vision alerts for potentially dangerous activity near high-risk urban zones. Built around a camera feed, OpenCV and YOLO-based detection, with an alert concept for monitoring teams.</p><div class="project-tags"><span>Python</span><span>OpenCV</span><span>YOLOv8</span><span>Computer Vision</span></div></div><div class="project-arrow">↗</div></article>
+          <article class="project-card reveal"><div class="project-count">03</div><div class="project-info"><div class="project-top"><span class="project-type">DATA ANALYTICS</span><span class="project-status status-complete">Completed project</span></div><h3>Amazon Dashboard using Power BI</h3><p>A data analytics project using Amazon-related data to create an interactive dashboard in Microsoft Power BI and present information in a visual format.</p><div class="project-tags"><span>Power BI</span><span>Data Analytics</span><span>Dashboard</span></div></div><div class="project-arrow">↗</div></article>
+          <article class="project-card reveal"><div class="project-count">04</div><div class="project-info"><div class="project-top"><span class="project-type">WADHWANI · NEN IGNITE 2026</span><span class="project-status status-programme">Programme project</span></div><h3>AI Career Guidance</h3><p>A career-guidance website concept developed through the Ignite programme, focused on helping learners explore career directions through assessments, recommendations and skill-gap awareness.</p><div class="project-tags"><span>Career Guidance</span><span>AI Concept</span><span>Innovation</span></div></div><div class="project-arrow">↗</div></article>
+          <article class="project-card reveal"><div class="project-count">05</div><div class="project-info"><div class="project-top"><span class="project-type">PYTHON · PERSONAL PROJECT</span><span class="project-status status-planned">Planned / to build</span></div><h3>Student Performance Management System</h3><p>A planned Python application for organising student details and academic records, calculating totals and averages, and displaying grades and pass/fail results.</p><div class="project-tags"><span>Python</span><span>OOP</span><span>Data Handling</span></div></div><div class="project-arrow">↗</div></article>
+          <article class="project-card reveal"><div class="project-count">06</div><div class="project-info"><div class="project-top"><span class="project-type">WEB DEVELOPMENT · PERSONAL PROJECT</span><span class="project-status status-planned">Planned / to build</span></div><h3>Campus Event Management Website</h3><p>A planned website concept to present campus events, share schedules and event details, and provide a simple student registration interface.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><div class="project-arrow">↗</div></article>
+        </div>
+        <p class="project-note"><span>NOTE</span> Project labels reflect their current stage. Planned concepts are not presented as completed or deployed applications.</p>
+      </div>
+    </section>
+
+    <section class="section section-certifications" id="certifications">
+      <div class="section-shell">
+        <div class="section-heading reveal"><p class="section-label">05 / CERTIFICATIONS & ACHIEVEMENTS</p><h2>Learning, recognised<br><em>along the way.</em></h2></div>
+        <div class="cert-layout">
+          <div class="cert-column reveal"><p class="column-label">CERTIFICATIONS</p>
+            <article class="cert-item"><span class="cert-mark">NPTEL</span><div><h3>Fundamentals of Internet of Things</h3><p>NPTEL · Score: 81%</p></div><span class="cert-index">01</span></article>
+            <article class="cert-item"><span class="cert-mark">NPTEL</span><div><h3>Fundamentals of Generative AI and Large Language Models</h3><p>NPTEL · Score: 71%</p></div><span class="cert-index">02</span></article>
+            <article class="cert-item"><span class="cert-mark">Q</span><div><h3>Introduction to Quantum Technology and Applications</h3><p>Quantum technology learning certificate</p></div><span class="cert-index">03</span></article>
+            <article class="cert-item"><span class="cert-mark">PY</span><div><h3>Python Programming Certificate</h3><p>Programming course</p></div><span class="cert-index">04</span></article>
+            <article class="cert-item"><span class="cert-mark">HTML</span><div><h3>HTML Course Certificate</h3><p>Web development fundamentals</p></div><span class="cert-index">05</span></article>
+            <article class="cert-item"><span class="cert-mark">QISE</span><div><h3>QISE Certificate</h3><p>Quantum-related learning</p></div><span class="cert-index">06</span></article>
+          </div>
+          <div class="achievement-column reveal"><p class="column-label">COLLEGE ACHIEVEMENTS & PARTICIPATION</p><div class="achievement-feature"><span class="achievement-star">✳</span><h3>Exploring beyond<br>the classroom.</h3><p>Taking part in technical events, student activities and collaborative learning opportunities.</p></div><div class="achievement-list"><div><span>01</span>Hackathon Certificate</div><div><span>02</span>Ideathon Certificate</div><div><span>03</span>Quiz Certificate</div><div><span>04</span>IoT Club Certificate</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-development" id="development">
+      <div class="section-shell">
+        <div class="section-heading heading-row reveal"><div><p class="section-label">06 / PROFESSIONAL DEVELOPMENT</p><h2>Learning through<br><em>practice.</em></h2></div><p class="heading-aside">A concise view of technical learning and project-based practice. No company internship or employment is claimed.</p></div>
+        <div class="development-grid">
+          <article class="development-card reveal"><span class="development-no">01 / TRAINING</span><div class="development-icon">Py</div><h3>Python Development</h3><p>Building programming foundations through Python syntax, functions, object-oriented concepts and coding exercises.</p><span class="development-meta">PROGRAMMING PRACTICE</span></article>
+          <article class="development-card reveal"><span class="development-no">02 / TRAINING</span><div class="development-icon">&lt;/&gt;</div><h3>Web Development</h3><p>Learning website structure and page-building fundamentals with HTML, alongside introductory styling concepts.</p><span class="development-meta">WEB FUNDAMENTALS</span></article>
+          <article class="development-card reveal"><span class="development-no">03 / PROJECT PRACTICE</span><div class="development-icon">▥</div><h3>Data Analytics</h3><p>Applying data presentation concepts through the Amazon dashboard project created with Microsoft Power BI.</p><span class="development-meta">POWER BI PROJECT PRACTICE</span></article>
+        </div>
+        <p class="training-note">This section describes learning and project practice; it does not represent formal internships with companies.</p>
+      </div>
+    </section>
+
+    <section class="section section-profiles" id="profiles">
+      <div class="section-shell profile-strip reveal"><div><p class="section-label">07 / CODING & PROFESSIONAL PROFILES</p><h2>Find me<br><em>around the web.</em></h2></div><div class="profile-links"><a href="https://github.com/akkalaharshitha" target="_blank" rel="noreferrer"><span class="profile-link-icon">GH</span><span><strong>GitHub</strong><small>Projects & repositories</small></span><b>↗</b></a><a href="https://www.linkedin.com/in/akkala-harshitha-7177aa399" target="_blank" rel="noreferrer"><span class="profile-link-icon">in</span><span><strong>LinkedIn</strong><small>Professional profile</small></span><b>↗</b></a></div></div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="section-shell contact-shell reveal"><div><p class="section-label">08 / CONTACT</p><p class="contact-overline">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make<br><em>something meaningful.</em></h2><p class="contact-copy">I'm open to connecting, learning and exploring opportunities to grow in technology.</p><a class="button button-primary contact-button" href="mailto:akkalaharshitha8@gmail.com">Get in touch <span>↗</span></a></div><div class="contact-details"><span class="contact-label">EMAIL</span><a href="mailto:akkalaharshitha8@gmail.com">akkalaharshitha8@gmail.com ↗</a><span class="contact-label">PROFILES</span><a href="https://github.com/akkalaharshitha" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/akkala-harshitha-7177aa399" target="_blank" rel="noreferrer">LinkedIn ↗</a><div class="contact-signature">AH<span>.</span></div></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="section-shell footer-inner"><a class="brand" href="#home"><span class="brand-mark">AH</span><span>Akkala Harshitha<span class="brand-dot">.</span></span></a><p>Designed with intention. Built for what comes next.</p><a href="#home" class="back-top">BACK TO TOP ↑</a><span class="copyright">© <span id="year">2027</span> Akkala Harshitha</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" role="img" aria-label="Data Layers technology illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17212b"/><stop offset="1" stop-color="#0c1219"/></linearGradient><radialGradient id="glow"><stop stop-color="#d6a56a" stop-opacity=".22"/><stop offset="1" stop-color="#d6a56a" stop-opacity="0"/></radialGradient></defs>
+<rect width="270" height="270" fill="url(#bg)"/><circle cx="145" cy="128" r="118" fill="url(#glow)"/>
+<g stroke="#d6a56a" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="135" cy="88" rx="66" ry="22"/><path d="M69 88v92c0 13 30 23 66 23s66-10 66-23V88M69 134c0 13 30 23 66 23s66-10 66-23M69 180c0 13 30 23 66 23s66-10 66-23"/></g>
+<path d="M20 231h230" stroke="#ffffff" stroke-opacity=".12"/><text x="22" y="251" fill="#a8b4bf" font-family="Arial,sans-serif" font-size="8" letter-spacing="2.1">DATA LAYERS</text><text x="246" y="251" fill="#d6a56a" font-family="Arial,sans-serif" font-size="9" text-anchor="end">07</text>
+</svg>

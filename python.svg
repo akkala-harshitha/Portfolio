@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" role="img" aria-label="Python technology illustration">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17212b"/><stop offset="1" stop-color="#0c1219"/></linearGradient><radialGradient id="glow"><stop stop-color="#e6b96f" stop-opacity=".22"/><stop offset="1" stop-color="#e6b96f" stop-opacity="0"/></radialGradient></defs>
+<rect width="270" height="270" fill="url(#bg)"/><circle cx="145" cy="128" r="118" fill="url(#glow)"/>
+<g stroke="#e6b96f" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M92 102 57 137l35 35M178 102l35 35-35 35M148 89l-27 96"/><circle cx="125" cy="137" r="83" opacity=".22"/></g>
+<path d="M20 231h230" stroke="#ffffff" stroke-opacity=".12"/><text x="22" y="251" fill="#a8b4bf" font-family="Arial,sans-serif" font-size="8" letter-spacing="2.1">PYTHON</text><text x="246" y="251" fill="#e6b96f" font-family="Arial,sans-serif" font-size="9" text-anchor="end">01</text>
+</svg>
